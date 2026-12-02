@@ -1,0 +1,48 @@
+body{
+    background-image:url("images/cafepic.jpg");
+
+
+    background-color:rgb(59, 47, 21);
+    h1{
+        font-style:italic;
+        font-weight:790;
+    font-size:90px;
+    margin-top:48px;
+    margin-left:0px;
+    color:rgb(223, 197, 166);
+    }
+}
+.header{
+    background-color:rgb(34, 57, 57);
+    position:fixed;
+    top:10px;
+    right:0;
+    width: 390px;
+    text-align:center;
+    justify-content:space-around;
+    display:flex;
+    padding:10px;
+}
+.AVINASH2{
+    h1{
+        color:rgb(18, 18, 17);
+        font-size:larger;
+        font-size:50px;
+    }
+    p{
+        color:rgb(16, 18, 18);
+        font-size:medium;
+        font-size:30px;
+    }
+}
+footer{
+    color:white;
+    padding:10px;
+    justify-content:center;
+    display:flex;
+    background-color:rgb(82, 56, 41);
+    position:fixed;
+    bottom:0;
+    right:0;
+    left:0;
+}
