@@ -60,6 +60,7 @@ body{
     background-color: rgb(189, 136, 61);
     background-image: url("images/cafepic.jpg");
     background-size: 1920px 1080px;
+}
     
 
 
