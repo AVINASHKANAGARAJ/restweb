@@ -122,7 +122,7 @@ footer{
     right:0;
     left:0;
 }
-}
+
 menu.html
 <html>
     <head>
@@ -169,6 +169,7 @@ menu.css
 body{
     background-image:url("images/cafepic.jpg");
     background-color:rgb(68, 37, 9);
+}
 
 h1{
     color:rgb(237, 130, 7);
@@ -178,7 +179,7 @@ h1{
    margin-left:27px;
    font-weight:790;
    margin-bottom:0px;
-}    
+  
 }
 .header{
     background-color:rgb(142, 168, 168);
@@ -210,6 +211,7 @@ h1{
     padding:70px;
     width:190px;
     flex-direction:column;
+}
     
   
 h1{
@@ -327,16 +329,17 @@ h1{
     width:190px;
     flex-direction:column;
     border-radius:8px;
+}
  
 h1{
     
     font-style:italic;
     font-size:larger;
     text-align:center;
-    color:black
+    color:black;
    
 }    
-}
+
 .people img{
     height:200px;
     width: 200px;
@@ -397,15 +400,16 @@ body{
 
 
     background-color:rgb(59, 47, 21);
-    h1{
+}
+body h1{
         font-style:italic;
         font-weight:790;
     font-size:90px;
     margin-top:48px;
     margin-left:0px;
     color:rgb(223, 197, 166);
-    }
 }
+
 .header{
     background-color:rgb(34, 57, 57);
     position:fixed;
@@ -417,18 +421,17 @@ body{
     display:flex;
     padding:10px;
 }
-.AVINASH2{
-    h1{
+.AVINASH2 h1{
         color:rgb(18, 18, 17);
         font-size:larger;
         font-size:50px;
-    }
-    p{
+}
+.AVINASH2 p{
         color:rgb(16, 18, 18);
         font-size:medium;
         font-size:30px;
-    }
 }
+
 footer{
     color:white;
     padding:10px;
