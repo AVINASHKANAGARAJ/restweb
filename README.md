@@ -223,7 +223,7 @@ h1{
 
 
 
-}
+
 .menu img{
     width:190px;
     height:190px;
