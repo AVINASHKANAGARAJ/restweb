@@ -287,6 +287,8 @@ administration.css
 body{
     background-image:url("images/cafepic.jpg");
     background-color:rgb(224, 143, 3);
+  
+}
 h1{
     font-style:italic;
     font-weight:790;
@@ -294,8 +296,7 @@ h1{
     margin-top:40px;
     margin-left:0px;
     color:rgb(104, 91, 76);
-}    
-}
+}  
 .header{
     background-color:rgb(42, 67, 67);
     position:fixed;
@@ -343,8 +344,7 @@ h1{
     border-radius:8px;
     align-items:center;
     justify-content:center;
-    object-fit:cover;
-    object-position:top;
+    top:0;
 }
 footer{
     color:white;
